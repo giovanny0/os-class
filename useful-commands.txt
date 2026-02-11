@@ -1,0 +1,14 @@
+nuke build folders
+    rm -rf build
+
+Cmake (1)
+    cmake -S . -B build -G "Unix Makefiles" -DCMAKE_C_COMPILER=clang
+    or
+    cmake .. 
+    cmake .. ONLY works if im inside /build
+Make (2)
+    make -C build
+    or
+    make
+    make ONLY works if im inside /build
+

@@ -1,0 +1,18 @@
+H1. Dynamic Student Database:
+Develop a set of functions to manage a course of students using dynamic memory allocation. You do not need to worry about parsing user input for grading; simply implement the logic in functions.c.
+
+Requirements:
+
+1. CreateCourse: A function that accepts the number of students ($n$) and dynamically allocates memory for an array of $n$ Student structures. It must return the pointer to the first element.
+
+2. AddStudent: A function that populates the data (name and 3 grades) for a specific student in the array.
+
+3. FindTopStudent: A function that iterates through the array and returns a pointer to the student with the highest average grade.
+
+Note: You must include <stdlib.h> for memory allocation and <string.h> for name copying.
+
+The database must be handled using the functions provided in the functions.h file. The source code for those functions must be deployed in the functions.c file.
+
+Make sure your code passes the performance and style tests before submitting. You cannot change the functions’ names and the number (or order of the parameters) for each function. But feel free to fix any potential styling warnings on the functions.h provided file.
+
+Submit a .zip file containing the project folder. This folder must be named H1 and contain the folders: include, src, build, and test. You need to erase the contents of the build folder before submitting.

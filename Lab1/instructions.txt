@@ -1,0 +1,76 @@
+H1. Dynamic Student Database:
+Develop a set of functions to manage a course of students using dynamic memory allocation. You do not need to worry about parsing user input for grading; simply implement the logic in functions.c.
+
+Requirements:
+
+1. CreateCourse: A function that accepts the number of students ($n$) and dynamically allocates memory for an array of $n$ Student structures. It must return the pointer to the first element.
+
+2. AddStudent: A function that populates the data (name and 3 grades) for a specific student in the array.
+
+3. FindTopStudent: A function that iterates through the array and returns a pointer to the student with the highest average grade.
+
+Note: You must include <stdlib.h> for memory allocation and <string.h> for name copying.
+
+The database must be handled using the functions provided in the functions.h file. The source code for those functions must be deployed in the functions.c file.
+
+Make sure your code passes the performance and style tests before submitting. You cannot change the functions’ names and the number (or order of the parameters) for each function. But feel free to fix any potential styling warnings on the functions.h provided file.
+
+Submit a .zip file containing the project folder. This folder must be named H1 and contain the folders: include, src, build, and test. You need to erase the contents of the build folder before submitting.
+
+H2. Command-Line Calculator
+Objective: Develop a program that performs basic arithmetic operations based on command-line arguments. The logic must be separated into a dedicated function.
+
+Requirements:
+
+1. Arguments: The program must accept exactly 3 arguments after the executable name: [Number1] [Operator] [Number2].
+
+Example: ./console_calculator 10 + 5
+2. Operators: Support the following characters:
+
++ (Addition)
+- (Subtraction)
+x (Multiplication - Note: We use 'x' instead of '' to avoid shell expansion issues during testing, but your code should ideally handle both if possible. For this lab, 'x' is –
+/ (Division)
+^ (Power - use pow() from <math.h>)
+3. Functionality (functions.c):
+
+Implement a function Calculate that takes the two numbers and the operator character.
+It should store the result in a pointer variable.
+It should return a status code: 0 for success, -1 for error (e.g., division by zero or invalid operator).
+4. Main Logic (main.c):
+
+Parse the arguments using atof.
+Call Calculate.
+Success: Print formatted output: 10.00 + 5.00 = 15.00
+Error: Print Error: Division by zero or Error: Invalid operator.
+Keep in mind that the math library needs to be linked in. Search for the command “target_link_libraries” in cmake.
+
+Make sure your code passes the performance and style tests before submitting. You cannot change the functions’ names and the number (or order of the parameters) for each function. But feel free to fix any potential styling warnings on the functions.h provided file.
+
+Submit a .zip file containing the project folder. This folder must be named H2 and contain the folders: include, src, build, and test. You need to erase the contents of the build folder before submitting.
+
+H3. Coordinate Distance Calculator
+Objective: Develop a program that calculates the Euclidean distance between two points in a 2D plane. You must define a structure to represent a point and use the standard math library.
+
+Requirements:
+
+1. Data Structure: Define a typedef struct named Point that contains two floating-point numbers: x and y.
+
+2. Functionality (functions.c):
+
+Implement CalculateDistance which accepts two Point structures as arguments.
+It returns the Euclidean distance as a float using the formula:
+                                                             
+
+3. Command-Line Interface (main.c):
+
+The program must accept exactly 4 arguments: x1 y1 x2 y2.
+Example: ./distance 0 0 3 4
+It constructs two Point objects from these arguments and calls the function.
+Output: Distance: [Value] (formatted to two decimal places).
+Error Handling: If the argument count is incorrect, print Error: Invalid number of arguments.
+The distance must be computed using the function provided in the functions.h file. The source code for that function must be deployed in the functions.c file.
+
+Make sure your code passes the performance and style tests before submitting. You cannot change the functions’ names and the number (or order of the parameters) for each function. But feel free to fix any potential styling warnings on the functions.h provided file.
+
+Submit a .zip file containing the project folder. This folder must be named H3 and contain the folders: include, src, build, and test. You need to erase the contents of the build folder before submitting.
