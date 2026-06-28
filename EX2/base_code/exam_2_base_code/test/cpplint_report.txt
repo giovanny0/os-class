@@ -1,0 +1,3 @@
+Skipping input '../include/hello.h': Can't open for reading
+Skipping input '../src/hello.c': Can't open for reading
+Done processing ../src/main.c

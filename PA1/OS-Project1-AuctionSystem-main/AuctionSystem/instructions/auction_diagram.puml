@@ -1,0 +1,24 @@
+@startuml
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+title Auction System Architecture
+
+rectangle "Auction server" as AuctionServer {
+  rectangle "Socket server" as SocketServer
+}
+
+rectangle "Client: Ana\nSocket client" as Ana
+rectangle "Client: Gabriel\nSocket client" as Gabriel
+rectangle "Client: Laia\nSocket client" as Laia
+
+Ana <--> AuctionServer : connect / receive updates
+Gabriel <--> AuctionServer : connect / receive updates
+Laia <--> AuctionServer : connect / receive updates
+
+note right of AuctionServer
+  The server coordinates auctions,
+  manages shared state and timer
+end note
+
+@enduml

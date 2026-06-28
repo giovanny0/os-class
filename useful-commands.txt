@@ -12,3 +12,21 @@ Make (2)
     make
     make ONLY works if im inside /build
 
+
+
+ALL IN ONE
+
+cmake .. && make
+
+    or
+
+Nuke and crt:
+
+    rm -rf build && mkdir build && cd build && cmake .. && make && cd ../..
+
+THESE ONES ARE RAN FROM OUT OF BUILD FOLDER, NOT IN IT !!!!
+
+MY DEFINITIVE ONE
+
+    cd build && cmake .. && make && cd ../../tests && chmod +x * && ./performance_test.sh && ./style_test.sh
+

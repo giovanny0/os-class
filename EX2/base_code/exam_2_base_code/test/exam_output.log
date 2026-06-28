@@ -1,0 +1,5 @@
+[ENCRYPTOR] Memory block successfully verified.
+[ENCRYPTOR] Mutex locked. Waiting 1 second to populate array.
+[ENCRYPTOR] Memory block populated.
+[ENCRYPTOR] Target Hash generated. Waiting for decryption threads...
+[ENCRYPTOR] Decryption successful! Key found: 249941

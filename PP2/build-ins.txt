@@ -1,0 +1,16 @@
+# Rust build commands (run from project root, where Cargo.toml is)
+# Equivalent to: mkdir build && cd build && cmake .. && make
+
+cargo build                  # debug build   → target/debug/<binary>
+cargo build --release        # release build → target/release/<binary>
+cargo run                    # build + run (debug)
+cargo run --release          # build + run (release)
+cargo test                   # build + run all tests
+cargo test <test_name>       # run a single test by name
+
+# For this project (act-2):
+#   cd PP2/act-2
+#   cargo build
+#   cargo run                      (plays the game)
+#   cargo test                     (runs all 25 tests)
+#   ./tests/test_hangman.sh        (full grader script)
